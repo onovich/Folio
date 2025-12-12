@@ -1,0 +1,22 @@
+{
+    "name": "com.tenon.folio",
+    "version": "0.0.1",
+    "unity": "2019.4",
+    "author": {
+        "name": "onovich",
+        "email": "onovich1110@gmail.com"
+    },
+    "displayName": "TenonKit.Folio",
+    "description": "A pure, non-side-effect narrative core for branching plot management.",
+    "documentationURL": "https://github.com/onovich/Folio",
+    "hideInEditor": false,
+    "category": "Narrative",
+    "keywords": [
+        "TenonKit",
+        "narrative",
+        "branching",
+        "pure",
+        "core"
+    ],
+    "unityRelease": "16f1"
+}

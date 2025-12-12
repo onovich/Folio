@@ -1,0 +1,16 @@
+{
+    "name": "TenonKit.Folio.Sample",
+    "rootNamespace": "",
+    "references": [
+        "GUID:845cf80a209fd46e395784c7d212c5d7"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
